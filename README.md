@@ -59,19 +59,5 @@ Run the `Main.java` file. A menu will appear in the console where you can:
 6. Return Book
 7. Exit
 
-## Project Structure
-LibraryManagementSystem/
-├── src/
-│   ├── Main.java
-│   ├── Book.java
-│   ├── Member.java
-│   ├── Library.java
-│   ├── DBConnection.java
-│   └── exceptions/
-│       ├── BookNotAvailableException.java
-│       └── MemberNotFoundException.java
-├── setup.sql
-└── README.md
-
 ## Author
 Thirulochine
